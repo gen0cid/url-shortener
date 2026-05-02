@@ -1,0 +1,4 @@
+with-expecter: true
+all: true
+outpkg: "mocks"
+case: underscore
